@@ -1,0 +1,6 @@
+{
+  "name": "SkyCast Weather Dashboard",
+  "description": "A premium, glassmorphism-inspired weather dashboard offering real-time updates, 5-day and hourly forecasts, air quality index, and geocoding search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

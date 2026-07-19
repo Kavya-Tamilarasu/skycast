@@ -1,0 +1,21 @@
+{
+  "short_name": "SkyCast",
+  "name": "SkyCast Weather Pro Meteorology Dashboard",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?q=80&w=192&auto=format&fit=crop",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?q=80&w=512&auto=format&fit=crop",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#070b19",
+  "theme_color": "#38bdf8",
+  "display": "standalone",
+  "orientation": "portrait"
+}
