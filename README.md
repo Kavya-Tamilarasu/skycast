@@ -14,7 +14,9 @@ SkyCast is a modern weather intelligence platform that combines real-time meteor
 Unlike traditional weather applications, SkyCast not only displays current weather conditions but also analyzes atmospheric data to generate AI-powered weather advice, health precautions, travel suggestions, and outdoor activity recommendations.
 
 The application features a premium glassmorphism interface inspired by Apple Weather, Windows 11 Fluent Design, and modern dashboard aesthetics.
+## 🌐 Live Demo
 
+https://skycast-pro.onrender.com
 ---
 
 # ✨ Features
